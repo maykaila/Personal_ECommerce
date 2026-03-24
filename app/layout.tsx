@@ -15,6 +15,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Precious Treats",
   description: "Deliciously crafted treats baked with witchcraft.",
+  icons: {
+    icon: '/assets/icon.png',
+    shortcut: '/assets/icon.png',
+    apple: '/assets/icon.png',
+  },
+  manifest: '/manifest.json',
 };
 
 export default function RootLayout({
@@ -26,7 +32,7 @@ export default function RootLayout({
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full`}>
       <body 
         className="min-h-full flex flex-col bg-background text-foreground antialiased"
-        suppressHydrationWarning={true} // <--- ADD THIS LINE
+        suppressHydrationWarning={true}
       >
         {children}
       </body>
