@@ -85,7 +85,7 @@ export default function CheckoutModal({ isOpen, onClose, total, items }: Checkou
             
             <div className="bg-background/50 rounded-2xl p-4 mb-6 border border-main/5">
               <p className="text-[10px] font-black uppercase tracking-widest text-main/40 mb-1">Offering Accepted</p>
-              <p className="text-lg font-black text-accent">${total.toFixed(2)}</p>
+              <p className="text-lg font-black text-accent">₱{total.toFixed(2)}</p>
               {/* <p className="text-[9px] font-bold text-main/30 mt-2 uppercase tracking-tighter italic">Charged to Card ending in •••• 4242</p> */}
             </div>
 

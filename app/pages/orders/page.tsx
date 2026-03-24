@@ -75,7 +75,7 @@ export default function OrdersPage() {
                   </div>
                   <div className="text-left sm:text-right">
                     <p className="text-[10px] font-bold text-main/30 uppercase tracking-widest mb-1">Total Offering</p>
-                    <p className="text-2xl font-black text-main">${order.total.toFixed(2)}</p>
+                    <p className="text-2xl font-black text-main">₱{order.total.toFixed(2)}</p>
                   </div>
                 </div>
 

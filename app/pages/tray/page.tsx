@@ -150,7 +150,7 @@ export default function TrayPage() {
 
                   {/* Price & Trash */}
                   <div className="flex items-center gap-6 min-w-[120px] justify-end">
-                    <p className="font-black text-lg text-main/80">${(group.price * group.quantity).toFixed(2)}</p>
+                    <p className="font-black text-lg text-main/80">₱{(group.price * group.quantity).toFixed(2)}</p>
                     <button 
                       onClick={() => removeOne(group.allInstances)} 
                       className="p-2 text-red-300 hover:text-red-500 transition-colors"
@@ -180,16 +180,16 @@ export default function TrayPage() {
               <div className="space-y-4 text-sm font-medium">
                 <div className="flex justify-between">
                   <span className="opacity-40 uppercase tracking-tighter font-bold">Subtotal</span>
-                  <span className="font-black">${subtotal.toFixed(2)}</span>
+                  <span className="font-black">₱{subtotal.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="opacity-40 uppercase tracking-tighter font-bold">Offerings</span>
-                  <span className="font-black">${deliveryFee.toFixed(2)}</span>
+                  <span className="font-black">₱{deliveryFee.toFixed(2)}</span>
                 </div>
                 <div className="h-[1px] bg-main/5 my-4"></div>
                 <div className="flex justify-between text-2xl font-black">
                   <span>Total</span>
-                  <span className="text-accent italic">${total.toFixed(2)}</span>
+                  <span className="text-accent italic">₱{total.toFixed(2)}</span>
                 </div>
               </div>
 
