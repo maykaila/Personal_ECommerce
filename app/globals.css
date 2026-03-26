@@ -2,9 +2,10 @@
 
 :root {
   --background: #ffecda;
-  --foreground: #1e151c;
+  --foreground: #59382c; /* Swapped from dark gray to your brand brown */
   --main-color: #59382c;
   --accent-color: #c1678a;
+  --cream-text: #ffecda; /* The magic ingredient */
 }
 
 @theme inline {
@@ -12,8 +13,10 @@
   --color-foreground: var(--foreground);
   --color-main: var(--main-color);
   --color-accent: var(--accent-color);
+  --color-cream: var(--cream-text);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-abril: var(--font-abril);
 }
 
 @media (prefers-color-scheme: dark) {
