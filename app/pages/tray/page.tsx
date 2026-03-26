@@ -86,7 +86,7 @@ export default function TrayPage() {
   };
 
   const subtotal = items.reduce((acc, item) => acc + item.price, 0);
-  const deliveryFee = items.length > 0 ? 5.00 : 0;
+  const deliveryFee = items.length > 0 ? 100.00 : 0;
   const total = subtotal + deliveryFee;
 
   if (loading) {

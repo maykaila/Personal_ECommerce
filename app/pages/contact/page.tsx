@@ -6,19 +6,22 @@ export default function ContactPage() {
     <div className="min-h-screen flex flex-col bg-background text-main">
       <Header />
       <main className="flex-grow max-w-4xl mx-auto px-8 py-20 w-full">
-        <h2 className="text-3xl font-black uppercase tracking-widest mb-8 text-center">Send a Message</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-          <div className="space-y-6">
-            <h3 className="font-bold text-lg">Reach Out</h3>
-            <p className="opacity-70 text-sm">Email: spells@precioustreats.com</p>
-            <p className="opacity-70 text-sm">Phone: +1 (555) MAGICK</p>
-            <p className="opacity-70 text-sm">Location: The Midnight Forest, Shop 3</p>
+        <h2 className="text-4xl font-abril italic mb-12 text-center text-main">Send us a crow</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
+          <div className="space-y-8">
+            <h3 className="font-abril text-2xl text-accent">Reach Out</h3>
+            <div className="space-y-4">
+               <p className="text-main/40 text-[10px] font-black uppercase tracking-widest">Email</p>
+               <p className="font-bold text-main">spells@precioustreats.com</p>
+               <p className="text-main/40 text-[10px] font-black uppercase tracking-widest pt-4">Location</p>
+               <p className="font-bold text-main">The Midnight Forest, Shop 3</p>
+            </div>
           </div>
           <form className="space-y-4">
-            <input type="text" placeholder="Name" className="w-full p-4 rounded-2xl bg-white border border-main/10 outline-none focus:border-accent" />
-            <input type="email" placeholder="Email" className="w-full p-4 rounded-2xl bg-white border border-main/10 outline-none focus:border-accent" />
-            <textarea placeholder="Your Request" className="w-full p-4 rounded-2xl bg-white border border-main/10 h-32 outline-none focus:border-accent"></textarea>
-            <button className="w-full bg-main text-white py-4 rounded-2xl font-bold hover:bg-accent transition">Cast Message</button>
+            <input type="text" placeholder="Name" className="w-full p-4 rounded-2xl bg-white/50 border border-main/5 outline-none focus:border-accent transition-colors" />
+            <input type="email" placeholder="Email" className="w-full p-4 rounded-2xl bg-white/50 border border-main/5 outline-none focus:border-accent transition-colors" />
+            <textarea placeholder="Your Request" className="w-full p-4 rounded-2xl bg-white/50 border border-main/5 h-32 outline-none focus:border-accent transition-colors"></textarea>
+            <button className="w-full bg-main text-background py-5 rounded-2xl font-black uppercase text-xs tracking-widest hover:bg-accent transition-all shadow-xl active:scale-95">Cast Message</button>
           </form>
         </div>
       </main>
