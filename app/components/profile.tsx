@@ -54,7 +54,7 @@ export default function ProfilePopup({ user, onClose }: ProfilePopupProps) {
               className="flex items-center gap-3 p-3 rounded-2xl hover:bg-background text-main transition group"
               onClick={onClose}
             >
-              <span className="text-lg group-hover:scale-110 transition">📦</span>
+             {/* <span className="text-lg group-hover:scale-110 transition">📦</span> */}
               <span className="font-medium text-main">My Orders</span>
             </Link>
             
@@ -62,7 +62,7 @@ export default function ProfilePopup({ user, onClose }: ProfilePopupProps) {
               onClick={() => setIsSettingsOpen(true)} 
               className="w-full flex items-center gap-3 p-3 rounded-2xl hover:bg-background text-main transition group"
             >
-              <span className="text-lg group-hover:scale-110 transition">⚙️</span>
+              {/*<span className="text-lg group-hover:scale-110 transition">⚙️</span>*/}
               <span className="font-medium text-main text-left">Account Settings</span>
             </button>
           </div>
@@ -73,7 +73,7 @@ export default function ProfilePopup({ user, onClose }: ProfilePopupProps) {
               onClick={handleLogout}
               className="w-full flex items-center gap-3 p-3 rounded-2xl text-red-500 hover:bg-red-50 transition font-bold"
             >
-              <span className="text-lg">👋</span>
+              {/*<span className="text-lg">👋</span>*/}
               <span>Logout</span>
             </button>
           </div>
