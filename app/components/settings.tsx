@@ -84,7 +84,7 @@ export default function SettingsModal({ onCloseAction }: { onCloseAction: () => 
                 onClick={handleDeleteAccount} 
                 className="w-full p-5 rounded-2xl bg-red-50 font-bold text-sm text-red-500 hover:bg-red-100 transition-all text-left flex justify-between items-center group"
               >
-                Delete Account <span className="group-hover:scale-110 transition-transform">⚠️</span>
+                Delete Account {/*<span className="group-hover:scale-110 transition-transform">⚠️</span>*/}
               </button>
             </div>
           )}
